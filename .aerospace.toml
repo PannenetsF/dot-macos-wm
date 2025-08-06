@@ -39,7 +39,7 @@ on-focus-changed = ['move-mouse window-lazy-center']
 [gaps]
 inner.horizontal = 1
 inner.vertical = 1
-outer.top = [{ monitor.'built-in' = 0}, { monitor."main" = 30 }, 5]
+outer.top = [{ monitor.'built-in' = 0}, 32]
 outer.left = 1
 outer.bottom = 1
 outer.right = 1
