@@ -14,4 +14,6 @@ else
 	LABEL="?"
 fi
 
-sketchybar --set $NAME label=$LABEL
+ICON_LABEL="  :$NAME:"
+echo $ICON_LABEL >> ~/aaaa
+sketchybar --set $NAME label="$ICON_LABEL" label.font="sketchybar-app-font:Regular:16.00" icon="$LABEL" label.drawing=on

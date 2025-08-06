@@ -174,6 +174,9 @@ function __icon_map() {
    "FaceTime" | "FaceTime 通话")
         icon_result=":face_time:"
         ;;
+    "Feishu")
+        icon_result=":feishu:"
+        ;;
    "Figma")
         icon_result=":figma:"
         ;;

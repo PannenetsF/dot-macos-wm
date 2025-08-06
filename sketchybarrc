@@ -98,7 +98,7 @@ source "$ITEM_DIR/cpu.sh"
 source "$ITEM_DIR/weather.sh"
 
 source "$ITEM_DIR/wechat.sh"
-source "$ITEM_DIR/feishu.sh"
+source "$ITEM_DIR/lark.sh"
 
 
 sketchybar --hotload off
